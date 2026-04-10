@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        color-scheme: dark;
+    }
+
+    body {
+        @apply bg-stone-950 text-stone-100;
+    }
+
+    a {
+        @apply text-inherit;
+    }
+
+    input,
+    textarea,
+    select {
+        @apply outline-none;
+    }
+}

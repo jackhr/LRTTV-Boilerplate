@@ -1,0 +1,13 @@
+/database.sqlite
+/admin/.env
+/admin/node_modules
+/admin/public/build
+/admin/public/hot
+/admin/public/gallery
+/admin/vendor
+/client/.env
+/client/node_modules
+/client/public/build
+/client/public/hot
+/client/public/gallery
+/client/vendor
